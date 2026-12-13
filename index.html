@@ -4011,13 +4011,39 @@
       <div class="projects-container">
 
         <div class="reveal sr sr-up">
-          <span class="section-label">Projects</span>
+          <span class="section-label" id="proj-heading">Projects</span>
           <p class="section-subheading">
             Production-grade ML pipelines, AI chatbots, and full-stack platforms — built with real data and real constraints.
           </p>
         </div>
 
         <div class="proj-list reveal-stagger">
+
+          <!-- ── Credit Risk Monitor ── -->
+          <div class="proj-card spotlight tilt sr sr-up sr-d3">
+            <div class="proj-card-header">
+              <div class="proj-card-title-row">
+                <h3 class="proj-card-title">Credit Risk Monitor</h3>
+              </div>
+              <p class="proj-card-desc">
+                A team-built borrower monitoring pilot that pairs <strong>SEC financial statements with simulated loans</strong>.
+                PostgreSQL rules test current-ratio and interest-coverage covenants, assign risk grades, and open auditable
+                watchlist events when a borrower breaches a covenant. A Python workflow imports new filings and refreshes portfolio reports.
+              </p>
+            </div>
+            <div class="proj-metrics-row">
+              <div class="proj-metric"><span class="proj-metric-val">10</span><span class="proj-metric-lbl">Public Companies</span></div>
+              <div class="proj-metric"><span class="proj-metric-val">120</span><span class="proj-metric-lbl">Quarterly Financial Records</span></div>
+            </div>
+            <div class="proj-tech-row">
+              <span>Python</span><span>PostgreSQL</span><span>SQL</span><span>SEC Filings</span><span>Portfolio Reporting</span>
+            </div>
+            <div class="proj-links-row">
+              <a href="https://github.com/1806khush/credit-risk-monitoring" class="proj-btn proj-btn-primary" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+              </a>
+            </div>
+          </div>
 
           <!-- ── 1. Insider Trading Signal Classifier ── -->
           <div class="proj-card spotlight tilt sr sr-up sr-d1">
